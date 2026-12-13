@@ -1,9 +1,12 @@
 ---
 name: solution-design
-description: "Explore existing solutions, compare technical approaches and decide what to reuse or build. Use before committing to a stack, adding a substantial capability, or revisiting a costly implementation."
+description: "On explicit request for solution-design, compare existing solutions, decide what to reuse or build, and prepare a technical decision for the project."
+license: MIT
 ---
 
 # Solution Design
+
+Run when the user selects this skill or explicitly asks to use it. If the client only suggested it based on the topic, leave it inactive. Resolve supporting files relative to this SKILL.md. Use the available project, research and verification tools within the user's permissions. When access is limited, state which conclusions remain unverified.
 
 Answer in the user's language. Start from the outcome the user needs. Finish with a recommendation the user can challenge and a precise account of which work remains for the team.
 

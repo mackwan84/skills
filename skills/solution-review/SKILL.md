@@ -1,9 +1,12 @@
 ---
 name: solution-review
-description: "Check how approved technical decisions survive specifications, tickets and implementation. Use for a read-only planning or delivery review, including whether new evidence undermines an earlier choice."
+description: "On explicit request for solution-review, trace approved technical decisions through specs, tickets and code. Check whether the original assumptions still hold."
+license: MIT
 ---
 
 # Solution Review
+
+Run when the user selects this skill or explicitly asks to use it. If the client only suggested it based on the topic, leave it inactive. Resolve supporting files relative to this SKILL.md. If the client cannot inspect the repository or tracker, review the supplied material and identify any evidence you could not check.
 
 Work read-only. Respond in the user's language. Review the requested scope. Leave fixes, changed decisions, commits, tracker updates and approvals to separately authorized work. This skill works with plain text, existing records or a supplied decision list.
 
