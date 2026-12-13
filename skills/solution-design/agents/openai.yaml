@@ -1,6 +1,6 @@
 interface:
   display_name: "Solution Design"
-  short_description: "比较开源方案，验证关键假设，划清复用和自研边界"
+  short_description: "调研开源项目，比较技术路线，验证关键假设并划清复用与自研边界"
   default_prompt: "Use $solution-design to compare practical approaches for the current request and prepare a decision for review."
 
 policy:
