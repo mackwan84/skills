@@ -1,0 +1,7 @@
+interface:
+  display_name: "Solution Review"
+  short_description: "对照已确认的技术决策，检查规格、任务、实现与原始约束是否一致"
+  default_prompt: "Use $solution-review to trace approved decisions through the available specs, tickets and implementation, citing evidence for each finding."
+
+policy:
+  allow_implicit_invocation: false
